@@ -1,0 +1,29 @@
+Generated meteo_analisys app
+
+16:45:50.513 [warning] retry: got exception, will retry in 1000ms, 3 attempts left
+
+16:45:50.513 [warning] retry: got exception, will retry in 1000ms, 3 attempts left
+
+16:45:50.513 [warning] retry: got exception, will retry in 1000ms, 3 attempts left
+
+16:45:50.521 [warning] ** (Req.TransportError) timeout
+
+16:45:50.521 [warning] ** (Req.TransportError) timeout
+
+16:45:50.521 [warning] ** (Req.TransportError) timeout
+================================================================================
+                       METEO ANALYSIS - TERMINAL HUD                            
+================================================================================
+ Data de Execução  : 29/11/2026                                             
+ Tempo de Execução : 10004.32 ms                                         
+ Fonte de Dados    : Open-Meteo API (https://open-meteo.com)                    
+ Modelo Concorrente: Atores OTP (DynamicSupervisor + GenServers)               
+ Janela Analisada  : 6 Dias (Hoje + 5 Dias)                                    
+================================================================================
+
+
+================================================================================
+ RESUMO DOS RESULTADOS CALCULADOS
+================================================================================
+
+================================================================================
